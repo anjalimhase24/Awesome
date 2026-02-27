@@ -1,63 +1,143 @@
 <!DOCTYPE html>
-<html lang="en">
+<html >
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About - MyProject</title>
+     <title>About - MyProject</title>
     <style>
-        *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;}
-        body{background:linear-gradient(135deg,#6a11cb,#2575fc);color:white;}
-        header{display:flex;justify-content:space-between;align-items:center;padding:20px 50px;background:rgba(0,0,0,0.2);}        
-        .logo{font-size:24px;font-weight:bold;}        
-        nav a{text-decoration:none;color:white;margin-left:20px;transition:0.3s;}        
-        nav a:hover{color:#ffd700;}        
-        .about-section{padding:80px 20px;display:flex;justify-content:center;align-items:center;}        
-        .about-box{background:white;color:black;max-width:800px;padding:40px;border-radius:20px;box-shadow:0 15px 30px rgba(0,0,0,0.3);text-align:center;}        
-        .about-box h1{margin-bottom:20px;font-size:36px;}        
-        .about-box p{font-size:18px;line-height:1.6;margin-bottom:15px;}        
-        .features{display:flex;gap:20px;justify-content:center;margin-top:25px;flex-wrap:wrap;}        
-        .feature-card{background:#f2f2f2;color:black;padding:20px;border-radius:15px;width:200px;transition:0.3s;}        
-        .feature-card:hover{transform:translateY(-8px);}        
-        footer{text-align:center;padding:20px;background:rgba(0,0,0,0.3);margin-top:40px;}        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #6a11cb, #2575fc);
+            color: white;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background: rgba(0, 0, 0, 0.2);
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            margin-left: 20px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffd700;
+        }
+
+        .about-section {
+            padding: 80px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .about-box {
+            background: white;
+            color: black;
+            max-width: 800px;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+            text-align: center;
+        }
+
+        .about-box h1 {
+            margin-bottom: 20px;
+            font-size: 36px;
+        }
+
+        .about-box p {
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .features {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 25px;
+            flex-wrap: wrap;
+        }
+
+        .feature-card {
+            background: #f2f2f2;
+            color: black;
+            padding: 20px;
+            border-radius: 15px;
+            width: 200px;
+            transition: 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-8px);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.3);
+            margin-top: 40px;
+        }
     </style>
 </head>
+
 <body>
 
-<header>
-    <div class="logo">MyProject</div>
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
-    </nav>
-</header>
+    <header>
+        <div class="logo">MyProject</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
 
-<section class="about-section">
-    <div class="about-box">
-        <h1>About Our Website</h1>
-        <p>This is a simple and attractive HTML and CSS project designed for students and beginners. It shows how to create a modern website layout using basic web technologies.</p>
-        <p>The project includes a Home page, About page, and Contact page with clean UI, hover effects, and responsive design.</p>
-        
-        <div class="features">
-            <div class="feature-card">
-                <h3>Simple Design</h3>
-                <p>Easy and clean layout.</p>
-            </div>
-            <div class="feature-card">
-                <h3>Student Friendly</h3>
-                <p>Perfect for college projects.</p>
-            </div>
-            <div class="feature-card">
-                <h3>Attractive UI</h3>
-                <p>Modern colors and effects.</p>
+    <section class="about-section">
+        <div class="about-box">
+            <h1>About Our Website</h1>
+            <p>This is a simple and attractive HTML and CSS project designed for students and beginners. It shows how to
+                create a modern website layout using basic web technologies.</p>
+            <p>The project includes a Home page, About page, and Contact page with clean UI, hover effects, and
+                responsive design.</p>
+
+            <div class="features">
+                <div class="feature-card">
+                    <h3>Simple Design</h3>
+                    <p>Easy and clean layout.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Student Friendly</h3>
+                    <p>Perfect for college projects.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Attractive UI</h3>
+                    <p>Modern colors and effects.</p>
+                </div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
-<footer>
-    <p>© 2026 MyProject | About Page</p>
-</footer>
+    <footer>
+        <p>© 2026 MyProject | About Page</p>
+    </footer>
 
 </body>
+
 </html>
